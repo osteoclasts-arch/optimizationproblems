@@ -1,0 +1,18 @@
+=== RIGOROUS INTERVAL-ARITHMETIC TREFOIL CERTIFICATION ===
+Curve: trefoil_K252.txt (K=252 cubic Bezier segments per 1/6 fundamental domain, D3 symmetry)
+Target thickness radius r_cert = 1.000000000000
+[1/4] ARCLENGTH CERTIFIED in 0.301s:
+      L in [32.742934622973, 32.742934625316]  (width = 2.342e-09)
+[2/4] CURVATURE (kappa <= 1/r_cert = 1.000000000000): PASSED in 0.039s (22108 boxes, max_k_hi=1.000000000000)
+[3/4] DOUBLY-CRITICAL DISTANCE (>= 2*r_cert): PASSED in 9.872s
+      total_boxes=4510348 (arc=74389, dist=1455544, non_dc=915753)
+  [TOPO] min ||v_2d||^2 >= 0.000006, max kappa_2d <= 2.628202, safe 3D-arc diagonal strip < 1.195339
+  [TOPO] Crossing box B* = [0.04500,0.07500]x[0.04500,0.07500] on (0,123)x(3,123) CERTIFIED:
+         dz in [2.040109, 2.040296] > 0, detJ in [-0.000737, -0.000736] != 0, Poincare-Miranda PASSED!
+  [TOPO] Global xy-crossing exclusion certified in 381072 boxes (ZERO extraneous crossings)!
+[4/4] TREFOIL TOPOLOGY (3-crossing alternating diagram): PASSED in 0.416s
+
+==========================================================
+ALL 4 RIGOROUS CERTIFICATES PASSED in 10.627s total!
+CERTIFIED UPPER BOUND:  C_22c <= L(3_1) <= 32.7429346253
+==========================================================

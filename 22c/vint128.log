@@ -1,0 +1,18 @@
+=== PURE EXACT-INTEGER (__int128, ZERO-FLOAT) TREFOIL VERIFIER ===
+Curve: trefoil_K252.txt (degree=3, K=252 Bezier segments per 1/6, D3 symmetry)
+Target r_cert in [1.000000000000, 1.000000000000]
+[1/4] ARCLENGTH CERTIFIED in 376 ms:
+      L in [32.742934623908, 32.742934624388]
+[2/4] CURVATURE (kappa <= 1/r_cert): PASSED in 95 ms (21920 boxes, max_k_hi <= 1.000000000000)
+[3/4] DOUBLY-CRITICAL DISTANCE (>= 2*r_cert): PASSED in 26410 ms
+      total_boxes=4510300 (arc=74389, dist=1455525, non_dc=915748)
+  [TOPO] min ||v_2d||^2 >= 0.025867, max kappa_2d <= 2.628202, safe 3D-arc < 1.195339
+  [TOPO] Crossing box B* on (0,123)x(3,123) CERTIFIED:
+         dz in [2.040109, 2.040297] > 0, detJ in [-0.754399, -0.754125] != 0, Poincare-Miranda PASSED!
+  [TOPO] Global xy-crossing exclusion certified in 381072 boxes (ZERO extraneous crossings)!
+[4/4] TREFOIL TOPOLOGY (3-crossing alternating diagram): PASSED in 2110 ms
+
+==================================================================
+ALL 4 PURE-INTEGER (__int128) CERTIFICATES PASSED in 28994 ms total!
+CERTIFIED UPPER BOUND:  C_22c <= L(3_1) <= 32.7429346244
+==================================================================
